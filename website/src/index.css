@@ -97,3 +97,13 @@ a { color: var(--text); text-decoration: none; }
 .reveal { animation: rise 0.7s ease both; }
 .reveal-2 { animation: rise 0.7s 0.12s ease both; }
 .reveal-3 { animation: rise 0.7s 0.24s ease both; }
+
+/* The plain-HTML text section in index.html, outside the React root. */
+.guide { padding: 28px; margin-top: 24px; }
+.guide h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); margin-bottom: 14px; }
+.guide p, .guide li { color: var(--muted); line-height: 1.65; font-size: 0.95rem; }
+.guide p + p, .guide ol, .guide ol + p { margin-top: 12px; }
+.guide ol { padding-left: 1.4em; }
+.guide li + li { margin-top: 6px; }
+.guide strong { color: var(--text); }
+.guide a { color: var(--amber); text-decoration: underline; text-underline-offset: 2px; }
